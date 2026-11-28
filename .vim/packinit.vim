@@ -110,12 +110,14 @@ call s:add('eihigh/vim-aomi-grayscale')
 call s:add('superfunc/usda-syntax')
 call s:add('tani/dmacro.vim')
 call s:add('h-east/vim9ls')
+call s:add('viai-editor/viai-doc-ja')
+call s:add('nordtheme/vim', {'name': 'nord-vim'})
 
 "" denops
 call s:add('vim-denops/denops.vim')
 call s:add('vim-denops/denops-helloworld.vim')
-call s:add('todashuta/skkeleton', {'branch': 'vim9script'})
-call s:add('todashuta/vim-kensaku', {'branch': 'vim9script'})
+call s:add('vim-skk/skkeleton')
+call s:add('lambdalisue/vim-kensaku')
 call s:add('lambdalisue/vim-kensaku-command')
 
 """ ----------------------------------------
