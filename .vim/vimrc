@@ -716,7 +716,7 @@ autocmd vimrc User lsp_float_opened call popup_setoptions(
       \   'borderchars': (s:is_windows && s:is_terminal) ? ['-', '|', '-', '|', '+', '+', '+', '+'] : [],
       \ })
 
-if has('patch-9.2.1160')
+if has('viai')
   autocmd vimrc User lsp_setup call lsp#register_server({
         \   'name': 'vim9ls',
         \   'cmd': vim9ls#Command(),

@@ -109,7 +109,6 @@ call s:add('luochen1990/rainbow')
 call s:add('eihigh/vim-aomi-grayscale')
 call s:add('superfunc/usda-syntax')
 call s:add('tani/dmacro.vim')
-call s:add('h-east/vim9ls')
 call s:add('viai-editor/viai-doc-ja')
 call s:add('nordtheme/vim', {'name': 'nord-vim'})
 
