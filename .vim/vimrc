@@ -302,6 +302,7 @@ let g:vim_json_conceal = 0  " See :h ft-json-syntax
 "packadd! editorconfig
 if has('viai')
   packadd! viai-doc-ja
+  packadd! vim9ls
 else
   packadd! vimdoc-ja
 endif
@@ -372,7 +373,6 @@ packadd! vim-jsonpath
 packadd! rainbow
 packadd! vim-aomi-grayscale
 packadd! dmacro.vim
-packadd! vim9ls
 packadd! nord-vim
 
 "if exists('##TextChangedP')
