@@ -155,7 +155,7 @@ endfunction
 if s:is_windows
   "nnoremap  se      :<C-u>Explorer<Space>
   "nnoremap  sE      <Cmd>Explorer!<CR>
-  nnoremap  <C-w>N  <Cmd>!start gvim.exe<CR>
+  nnoremap  <C-w>N  <Cmd>execute $'!start {v:progpath}'<CR>
 endif
 
 nnoremap <Space>r  <Cmd>CtrlPMRUFiles<CR>
